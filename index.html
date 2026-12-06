@@ -1,169 +1,791 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08090b">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+
 <title>امیری و زینعلی | AZ VOLTEX</title>
-<meta name="description" content="طراحی و اجرای نورپردازی مدرن، لاین نوری، هالوژن و نور مخفی در اصفهان و شهرهای اطراف.">
+
+<meta name="description" content="امیری و زینعلی | طراحی و اجرای نورپردازی مدرن، لاین نوری، هالوژن، نور مخفی و برق تخصصی و حرفه‌ای">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
-:root{--bg:#08090b;--panel:#111317;--red:#ff2638;--muted:#a6a8ae;--white:#f7f7f8}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--white);font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 10%,#5e101b38,transparent 35%),radial-gradient(ellipse at 10% 55%,#171d2a55,transparent 38%),linear-gradient(120deg,#08090b,#0b0c10 55%,#09090b)}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,92%);margin:auto}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:relative;z-index:5}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}
-.logo{width:43px;height:43px;border:1px solid #ff2638aa;border-radius:13px;display:grid;place-items:center;color:var(--red);font-size:23px;box-shadow:0 0 25px #ff263833}
-.brand small{display:block;color:#a8a9ae;font-size:10px;letter-spacing:3px;direction:ltr}
-nav{display:flex;gap:27px;color:#c5c6cb;font-size:13px}
-nav a:hover{color:var(--red)}
-.navbtn,.btn{padding:12px 19px;border-radius:9px;background:var(--red);font-weight:800;font-size:13px;box-shadow:0 8px 30px #ff26382b;transition:.25s}
-.navbtn:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ff263855}
-.hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:35px;padding:70px 0 80px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff6571;border:1px solid #ff263844;background:#ff263810;padding:8px 13px;border-radius:30px;font-size:12px}
-.dot{width:7px;height:7px;background:var(--red);border-radius:50%;box-shadow:0 0 14px var(--red)}
-h1{font-size:clamp(39px,5.6vw,70px);line-height:1.35;margin:22px 0 18px;font-weight:900;letter-spacing:-2px}
-h1 span{color:var(--red);text-shadow:0 0 35px #ff26384a}
-.lead{color:#b5b7bf;line-height:2.2;font-size:15px;max-width:540px}
-.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
-.btn.secondary{background:#ffffff0b;border:1px solid #ffffff25;box-shadow:none}
-.micro{display:flex;gap:23px;margin-top:37px;color:#858891;font-size:11px}
-.micro b{color:#fff;font-size:18px;display:block}
-.visual{height:490px;position:relative;display:grid;place-items:center;isolation:isolate}
-.visual:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:#ff1c3020;filter:blur(70px);z-index:-1}
-.frame{width:min(100%,470px);height:410px;border:1px solid #ffffff20;border-radius:25px;position:relative;overflow:hidden;background:linear-gradient(145deg,#171a20,#090a0d 65%);box-shadow:0 35px 100px #000b}
-.frame:before,.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff0b 50%,transparent 65%);transform:translateX(-100%);animation:shine 6s infinite}
-.frame:after{inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--red),transparent);transform:none;animation:none}
-.ceiling{position:absolute;inset:0;background:linear-gradient(155deg,#252a32 0 2%,transparent 2.2%),linear-gradient(25deg,transparent 49%,#ffffff0c 49.2%,transparent 50%),radial-gradient(ellipse at 50% 0%,#ffffff12,transparent 60%)}
-.lightline{position:absolute;height:4px;border-radius:10px;background:#fff;box-shadow:0 0 7px #fff,0 0 22px #ff3344,0 0 55px #ff2638;transform:rotate(-28deg)}
-.l1{width:390px;top:125px;left:40px}
-.l2{width:280px;top:225px;left:90px;transform:rotate(28deg)}
-.l3{width:230px;top:315px;left:130px;transform:rotate(-28deg)}
-.spot{position:absolute;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 8px 4px #fff,0 0 28px 12px #ff2638;top:80px;right:85px}
-.float{position:absolute;padding:13px 17px;border:1px solid #ffffff20;background:#11151bdc;backdrop-filter:blur(12px);border-radius:13px;font-size:12px;box-shadow:0 15px 40px #0008}
-.float strong{display:block;font-size:16px}
-.f1{right:-10px;top:35px}
-.f2{left:-12px;bottom:40px}
-.section{padding:85px 0}
-.sectionhead{text-align:center;margin-bottom:38px}
-.kicker{color:var(--red);font-size:12px;font-weight:800;letter-spacing:2px}
-.section h2{font-size:clamp(27px,4vw,42px);margin:10px 0}
-.sectionhead p{color:var(--muted);font-size:13px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.card{padding:25px 20px;border:1px solid #ffffff13;border-radius:17px;background:linear-gradient(145deg,#15181eaa,#0d0f13);transition:.3s;min-height:190px}
-.card:hover{transform:translateY(-7px);border-color:#ff263866;box-shadow:0 18px 45px #0008}
-.icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;color:#ff5b68;background:#ff263817;border:1px solid #ff263833;font-size:22px}
-.card h3{font-size:17px;margin:17px 0 7px}
-.card p{font-size:12px;color:#9da0a8;line-height:2}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.aboutbox{border:1px solid #ffffff17;border-radius:20px;padding:30px;background:linear-gradient(145deg,#171a20,#0c0d10)}
-.aboutbox p{color:#b0b2ba;line-height:2.3;font-size:14px}
-.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:20px}
-.checks span{font-size:12px;color:#ddd}
-.checks span:before{content:"✦";color:var(--red);margin-left:8px}
-.cta{border:1px solid #ff263844;border-radius:23px;padding:45px;background:radial-gradient(ellipse at 10% 50%,#ff26381e,transparent 50%),#111317;text-align:center}
-.cta h2{margin:0 0 10px}
-.cta p{color:#aeb0b8;font-size:13px;line-height:2}
-.contacts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
-.contact{padding:12px 17px;border:1px solid #ffffff20;background:#ffffff08;border-radius:10px;font-size:12px}
-.contact:hover{border-color:var(--red)}
-footer{border-top:1px solid #ffffff13;padding:25px 0;color:#7f828b;font-size:11px}
-.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
-.reveal.show{opacity:1;transform:none}
-@keyframes shine{0%,55%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
-@media(max-width:850px){
-nav{display:none}
-.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:10px}
-.visual{height:400px}
-.frame{height:340px}
-.l1{width:300px}
-.l2{width:230px}
-.l3{width:190px}
-.cards{grid-template-columns:repeat(2,1fr)}
-.about{grid-template-columns:1fr;gap:20px}
-.f1{right:0}
-.f2{left:0}
+:root {
+  --red: #ff1744;
+  --dark: #080808;
+  --card: #141414;
+  --white: #ffffff;
+  --gray: #aaaaaa;
 }
-@media(max-width:480px){
-header{height:70px}
-.navbtn{padding:10px 12px;font-size:11px}
-.brand{font-size:13px}
-.logo{width:38px;height:38px}
-.hero{min-height:auto}
-h1{letter-spacing:-1px}
-.visual{height:340px}
-.frame{height:290px}
-.l1{width:245px;top:95px}
-.l2{width:190px;top:165px}
-.l3{width:160px;top:230px}
-.float{font-size:10px;padding:10px}
-.f1{top:12px}
-.f2{bottom:8px}
-.cards{gap:10px}
-.card{padding:17px 14px;min-height:175px}
-.section{padding:60px 0}
-.cta{padding:30px 18px}
-.micro{gap:15px}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: var(--dark);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(8,8,8,.92);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255,23,68,.25);
+}
+
+.navbar {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--red);
+  text-shadow: 0 0 15px var(--red);
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.menu a:hover {
+  color: var(--red);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 75% 40%, rgba(255,23,68,.18), transparent 40%),
+    linear-gradient(135deg,#090909,#151515,#080808);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(255,23,68,.25);
+  border-radius: 50%;
+  right: -160px;
+  top: 100px;
+  box-shadow: 0 0 80px rgba(255,23,68,.15);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  padding: 90px 0;
+}
+
+.badge {
+  display: inline-block;
+  color: var(--red);
+  border: 1px solid var(--red);
+  padding: 7px 17px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 15px rgba(255,23,68,.15);
+}
+
+.hero h1 {
+  font-size: clamp(35px, 7vw, 72px);
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+.hero h1 span {
+  color: var(--red);
+  text-shadow: 0 0 25px rgba(255,23,68,.55);
+}
+
+.hero p {
+  color: #bbb;
+  font-size: 17px;
+  line-height: 2.2;
+  margin: 20px 0 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: .3s;
+  display: inline-block;
+}
+
+.btn-red {
+  background: var(--red);
+  color: white;
+  box-shadow: 0 0 20px rgba(255,23,68,.3);
+}
+
+.btn-red:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(255,23,68,.6);
+}
+
+.btn-outline {
+  border: 1px solid #555;
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+/* SECTION */
+
+section {
+  padding: 90px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title small {
+  color: var(--red);
+  font-size: 13px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-top: 10px;
+  font-weight: 900;
+}
+
+.section-title h2 span {
+  color: var(--red);
+}
+
+.section-title p {
+  color: var(--gray);
+  margin-top: 12px;
+}
+
+/* SERVICES */
+
+.services {
+  background: #0e0e0e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: linear-gradient(145deg,#191919,#101010);
+  border: 1px solid #292929;
+  padding: 32px 25px;
+  border-radius: 15px;
+  transition: .35s;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 0;
+  background: var(--red);
+  transition: .35s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--red);
+  box-shadow: 0 10px 35px rgba(255,23,68,.12);
+}
+
+.service-card:hover::before {
+  height: 100%;
+}
+
+.icon {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.service-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #999;
+  line-height: 2;
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about {
+  background:
+    radial-gradient(circle at 10% 50%,rgba(255,23,68,.1),transparent 35%),
+    #080808;
+}
+
+.about-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-visual {
+  min-height: 350px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,23,68,.35);
+  background:
+    linear-gradient(135deg,rgba(255,23,68,.18),transparent),
+    repeating-linear-gradient(135deg,#171717 0px,#171717 2px,#101010 2px,#101010 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: inset 0 0 60px rgba(255,23,68,.08);
+}
+
+.about-visual strong {
+  font-size: 42px;
+  font-weight: 900;
+  color: var(--red);
+  text-shadow: 0 0 25px rgba(255,23,68,.5);
+}
+
+.about-text h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-text h2 span {
+  color: var(--red);
+}
+
+.about-text p {
+  color: #aaa;
+  line-height: 2.4;
+  margin-bottom: 20px;
+}
+
+/* GALLERY */
+
+.gallery {
+  background: #101010;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  height: 230px;
+  border-radius: 13px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #333;
+  background: linear-gradient(135deg,#252525,#111);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .3s;
+}
+
+.gallery-item:hover {
+  border-color: var(--red);
+  transform: scale(1.025);
+  box-shadow: 0 0 25px rgba(255,23,68,.15);
+}
+
+.gallery-item span {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ddd;
+  text-shadow: 0 0 15px var(--red);
+}
+
+.gallery-item::after {
+  content: "AZ VOLTEX";
+  position: absolute;
+  bottom: 12px;
+  right: 15px;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* CONTACT */
+
+.contact {
+  background:
+    radial-gradient(ellipse at center,rgba(255,23,68,.12),transparent 60%),
+    #080808;
+  text-align: center;
+}
+
+.contact-box {
+  max-width: 750px;
+  margin: auto;
+  padding: 45px 25px;
+  border: 1px solid rgba(255,23,68,.3);
+  border-radius: 18px;
+  background: rgba(20,20,20,.8);
+}
+
+.contact-box h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.contact-box h2 span {
+  color: var(--red);
+}
+
+.contact-box p {
+  color: #aaa;
+  line-height: 2;
+  margin-bottom: 28px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.social {
+  min-width: 135px;
+  padding: 13px 20px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  transition: .3s;
+  font-weight: 700;
+}
+
+.social:hover {
+  background: var(--red);
+  border-color: var(--red);
+  transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+footer {
+  padding: 28px 15px;
+  text-align: center;
+  background: #050505;
+  border-top: 1px solid #222;
+  color: #777;
+  font-size: 13px;
+}
+
+footer strong {
+  color: var(--red);
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  .menu {
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-box {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:520px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 0;
+    gap: 12px;
+  }
+
+  .menu {
+    gap: 16px;
+  }
+
+  .hero {
+    min-height: 570px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item {
+    height: 210px;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+
+  .section-title h2 {
+    font-size: 26px;
+  }
 }
 </style>
 </head>
+
 <body>
-<div class="wrap">
+
 <header>
-<a class="brand" href="#top"><span class="logo">⚡</span><span>امیری و زینعلی<small>AZ VOLTEX</small></span></a>
-<nav><a href="#services">خدمات</a><a href="#about">درباره ما</a><a href="#contact">ارتباط با ما</a></nav>
-<a class="navbtn" href="#contact">شروع همکاری ↗</a>
+  <div class="container navbar">
+
+    <a href="#" class="logo">
+      AZ <span>VOLTEX</span>
+    </a>
+
+    <nav class="menu">
+      <a href="#home">خانه</a>
+      <a href="#services">خدمات</a>
+      <a href="#about">درباره ما</a>
+      <a href="#gallery">نمونه‌کارها</a>
+      <a href="#contact">ارتباط</a>
+    </nav>
+
+  </div>
 </header>
-<main id="top">
-<section class="hero">
-<div class="reveal">
-<div class="eyebrow"><i class="dot"></i> نورپردازی مدرن • اجرای تخصصی</div>
-<h1>فضا را روشن نکن؛<br><span>متفاوتش کن.</span></h1>
-<p class="lead">اینجا نور فقط روشنایی نیست؛ بخشی از طراحی و شخصیت فضای شماست. از ایده تا اجرا، جزئیات را با دقت و سلیقه به تصویر می‌کشیم.</p>
-<div class="actions"><a class="btn" href="#contact">برای اجرای پروژه تماس بگیر ↗</a><a class="btn secondary" href="#services">مشاهده خدمات</a></div>
-<div class="micro"><div><b>طراحی</b>متناسب با فضا</div><div><b>اجرای دقیق</b>با توجه به جزئیات</div><div><b>اصفهان</b>و شهرهای اطراف</div></div>
-</div>
-<div class="visual reveal">
-<div class="frame"><div class="ceiling"></div><i class="lightline l1"></i><i class="lightline l2"></i><i class="lightline l3"></i><i class="spot"></i></div>
-<div class="float f1">طراحی نور<strong>با نگاه متفاوت</strong></div><div class="float f2">AZ VOLTEX <strong>LIGHTING STUDIO</strong></div>
-</div>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="badge">
+        ⚡ تخصص، کیفیت و زیبایی در اجرا
+      </div>
+
+      <h1>
+        امیری و زینعلی<br>
+        <span>AZ VOLTEX</span>
+      </h1>
+
+      <p>
+        طراحی و اجرای نورپردازی مدرن<br>
+        خلق فضایی متفاوت با نور و هنر اجرا
+      </p>
+
+      <div class="buttons">
+        <a href="#contact" class="btn btn-red">
+          ارتباط با ما
+        </a>
+
+        <a href="#services" class="btn btn-outline">
+          مشاهده خدمات
+        </a>
+      </div>
+
+    </div>
+
+  </div>
 </section>
-<section class="section" id="services">
-<div class="sectionhead reveal"><div class="kicker">WHAT WE DO</div><h2>خدمات ما</h2><p>برای ساختن فضایی که در نگاه اول به‌یاد بماند.</p></div>
-<div class="cards">
-<article class="card reveal"><div class="icon">⌁</div><h3>لاین نوری</h3><p>اجرای خطوط نوری مدرن برای سقف و دیوار با طراحی هماهنگ با فضا.</p></article>
-<article class="card reveal"><div class="icon">✧</div><h3>نور مخفی</h3><p>ایجاد نورهای غیرمستقیم برای فضایی آرام، چشم‌نواز و حرفه‌ای.</p></article>
-<article class="card reveal"><div class="icon">◉</div><h3>هالوژن</h3><p>جانمایی و اجرای نورهای نقطه‌ای برای تاکید بر زیبایی جزئیات.</p></article>
-<article class="card reveal"><div class="icon">ϟ</div><h3>برق تخصصی</h3><p>خدمات برق‌کشی و اجرای اصولی روشنایی با توجه به نیاز پروژه.</p></article>
-</div>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+  <div class="container">
+
+    <div class="section-title">
+      <small>WHAT WE DO</small>
+      <h2>خدمات <span>تخصصی ما</span></h2>
+      <p>زیبایی در جزئیات است؛ قدرت در اجراست.</p>
+    </div>
+
+    <div class="grid">
+
+      <div class="service-card">
+        <div class="icon">💡</div>
+        <h3>لاین نوری</h3>
+        <p>
+          طراحی و اجرای انواع لاین نوری مدرن
+          برای ایجاد جلوه‌ای خاص و متفاوت.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">✨</div>
+        <h3>نور مخفی</h3>
+        <p>
+          اجرای نور مخفی سقف و دیوار
+          برای زیبایی و روشنایی حرفه‌ای.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🔆</div>
+        <h3>هالوژن</h3>
+        <p>
+          طراحی و نصب انواع هالوژن
+          با چیدمان اصولی و مدرن.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">⚡</div>
+        <h3>برق تخصصی</h3>
+        <p>
+          انجام خدمات برق تخصصی
+          و اجرای پروژه‌های برقی.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🏠</div>
+        <h3>نورپردازی مدرن</h3>
+        <p>
+          طراحی نورپردازی متناسب با
+          فضای داخلی و سلیقه مشتری.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🛠️</div>
+        <h3>اجرای پروژه</h3>
+        <p>
+          اجرای دقیق و حرفه‌ای پروژه‌ها
+          با توجه به جزئیات و کیفیت کار.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
-<section class="section" id="about">
-<div class="about">
-<div class="reveal"><div class="kicker">ABOUT AZ VOLTEX</div><h2>جزئیات، تفاوت را می‌سازند.</h2><p class="lead">در AZ VOLTEX تلاش می‌کنیم هر فضا، نورپردازی متناسب با معماری و سلیقه خودش را داشته باشد. از انتخاب طرح تا اجرای نهایی، کیفیت و تمیزی کار برای ما اهمیت دارد.</p></div>
-<div class="aboutbox reveal"><div class="kicker">WHY CHOOSE US</div><h2 style="font-size:25px">یک اجرای درست،<br>یک حس ماندگار.</h2><p>با بررسی فضا و توجه به جزئیات، راهکار نورپردازی مناسب پروژه شما را طراحی و اجرا می‌کنیم.</p><div class="checks"><span>توجه به جزئیات</span><span>طراحی مدرن</span><span>اجرای تمیز</span><span>هماهنگی با فضا</span></div></div>
-</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <div class="container about-box">
+
+    <div class="about-visual">
+      <strong>AZ VOLTEX</strong>
+    </div>
+
+    <div class="about-text">
+
+      <h2>
+        درباره <span>مجموعه ما</span>
+      </h2>
+
+      <p>
+        مجموعه امیری و زینعلی با هدف ارائه خدمات
+        تخصصی برق و نورپردازی مدرن فعالیت می‌کند.
+      </p>
+
+      <p>
+        از طراحی تا اجرا، تلاش ما خلق فضایی زیبا،
+        متفاوت و چشم‌نواز با استفاده از نور است.
+      </p>
+
+      <p>
+        کیفیت اجرا، دقت در جزئیات و رضایت مشتری
+        اولویت اصلی ماست.
+      </p>
+
+      <a href="#contact" class="btn btn-red">
+        شروع همکاری
+      </a>
+
+    </div>
+
+  </div>
+
 </section>
-<section class="section" id="contact">
-<div class="cta reveal"><div class="kicker">LET'S CREATE LIGHT</div><h2>پروژه بعدی شما، از یک گفتگو شروع می‌شود.</h2><p>برای مشاوره و هماهنگی اجرای نورپردازی در اصفهان و شهرهای اطراف با ما در ارتباط باشید.</p>
-<div class="contacts">
-<a class="contact" href="tel:09925222351">امیری · 09925222351</a>
-<a class="contact" href="tel:09138309774">زینعلی · 09138309774</a>
-<a class="contact" href="https://www.instagram.com/az.voltex.official/" target="_blank" rel="noopener">اینستاگرام ↗</a>
-<a class="contact" href="https://t.me/AZ_VOLTEX_OFFICIAL" target="_blank" rel="noopener">تلگرام ↗</a>
-<a class="contact" href="https://rubika.ir/barghaghil" target="_blank" rel="noopener">روبیکا ↗</a>
-</div></div>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+  <div class="container">
+
+    <div class="section-title">
+      <small>OUR PROJECTS</small>
+      <h2>گالری <span>نمونه‌کارها</span></h2>
+      <p>بخشی از ایده‌ها و طراحی‌های نورپردازی</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <span>لاین نوری مدرن</span>
+      </div>
+
+      <div class="gallery-item">
+        <span>نورپردازی سقف</span>
+      </div>
+
+      <div class="gallery-item">
+        <span>لاین کنج</span>
+      </div>
+
+      <div class="gallery-item">
+        <span>هالوژن</span>
+      </div>
+
+      <div class="gallery-item">
+        <span>نور مخفی</span>
+      </div>
+
+      <div class="gallery-item">
+        <span>طراحی مدرن</span>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
-</main>
-<footer><div class="foot"><span>© AZ VOLTEX — امیری و زینعلی</span><span>طراحی و اجرای نورپردازی مدرن | اصفهان</span></div></footer>
-</div>
-<script>
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-</script>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="container">
+
+    <div class="contact-box">
+
+      <h2>
+        با ما در <span>ارتباط باشید</span>
+      </h2>
+
+      <p>
+        برای مشاوره، سفارش و اجرای پروژه‌های نورپردازی
+        از طریق راه‌های ارتباطی زیر با ما در تماس باشید.
+      </p>
+
+      <div class="socials">
+
+        <a class="social"
+           href="https://www.instagram.com/az.voltex.official/"
+           target="_blank">
+          📸 اینستاگرام
+        </a>
+
+        <a class="social"
+           href="https://t.me/AZ_VOLTEX_OFFICIAL"
+           target="_blank">
+          ✈️ تلگرام
+        </a>
+
+        <a class="social"
+           href="https://rubika.ir/barghaghil"
+           target="_blank">
+          روبیکا
+        </a>
+
+        <a class="social"
+           href="tel:09925222351">
+          📞 تماس با امیری
+        </a>
+
+        <a class="social"
+           href="tel:09138309774">
+          📞 تماس با زینعلی
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>
+    طراحی و اجرا توسط <strong>AZ VOLTEX</strong>
+  </p>
+
+  <p style="margin-top:8px">
+    © تمامی حقوق برای امیری و زینعلی محفوظ است.
+  </p>
+</footer>
+
 </body>
 </html>
